@@ -40,6 +40,10 @@ GigaCode это типа OpenCode. Перейти в каталог с прое�
 
 ~/prog/java/companies@ /home/vasi/.local/opt/gigacode-cli/26.11.141/bin/gigacode --prompt-interactive
 
+GigaCode CLI - это [https://gitverse.ru/docs/ai/ai-assistant-gigacode/getting-started-with-gigacode/quick-start](https://gitverse.ru/docs/ai/ai-assistant-gigacode/getting-started-with-gigacode/quick-start),
+[https://neuraldeep.ru/gigacode-cli](https://neuraldeep.ru/gigacode-cli),
+[Российский ответ Claude и ChatGPT: что такое GigaCode CLI от Сбера и кому он нужен](https://dzen.ru/a/apaLic1e8Veh1Nze) и т.п.
+
 ````shell
 docker ps
 ````
