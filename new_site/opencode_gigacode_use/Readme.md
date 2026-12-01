@@ -38,7 +38,7 @@ curl -X POST http://localhost:8081/v1/chat/completions \
 2. ЗАПУСК ОБОЛОЧКИ из каталога с проектом:
 GigaCode это типа OpenCode. Перейти в каталог с проектом и запустить:
 
-каталог с проектом@ /home/vasi/.local/opt/gigacode-cli/26.11.141/bin/gigacode --prompt-interactive
+~/prog/java/companies@ /home/vasi/.local/opt/gigacode-cli/26.11.141/bin/gigacode --prompt-interactive
 
 ````shell
 docker ps
