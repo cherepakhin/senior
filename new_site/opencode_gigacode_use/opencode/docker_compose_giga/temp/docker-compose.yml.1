@@ -1,0 +1,23 @@
+version: "3.8"
+
+services:
+  gigachat:
+    image: your-gigachat-image:tag  # замени на реальный образ/тег из твоего проекта
+    container_name: gigachat
+    restart: unless-stopped
+    ports:
+      - "8080:8080"                 # внешний порт:внутренний порт
+    environment:
+      - PORT=8080
+      - GIGACHAT_API_KEY=${GIGACHAT_API_KEY}  # возьми из .env
+      # добавь другие переменные, которые требует твой образ
+    volumes:
+      - gigachat_data:/data         # персистентные данные (если нужны)
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  gigachat_data:

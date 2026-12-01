@@ -1,0 +1,20 @@
+services:
+  gigachat:
+    image: gigachat:dev
+    container_name: gigachat
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    environment:
+      - PORT=8080
+      - GIGACHAT_API_KEY=${GIGACHAT_API_KEY}
+    volumes:
+      - gigachat_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  gigachat_data:
